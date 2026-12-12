@@ -1,1 +1,13 @@
-# SoftwareSecurity
+For this project, my client was Artemis Financial, a company that needed help improving the security of its software. They wanted to make sure their application was protected from security vulnerabilities and that sensitive information was being handled safely. My job was to review their software, identify security issues, and make improvements to help protect the application.
+
+I think I did a good job identifying security concerns and making the necessary changes to improve the application. I also added SHA-256 checksum functionality to help verify that information had not been changed or tampered with. Coding securely is important because it helps protect a company's information and its customers. A security issue could lead to stolen information, financial losses, and damage to a company's reputation. Having secure software helps build trust with customers and protects the company.
+
+One of the more challenging parts of this project was understanding the security vulnerabilities and figuring out how to fix them without breaking the existing application. I also had to learn how different security features worked together. However, it was helpful because it gave me a better understanding of how important security is when developing software.
+
+I increased the layers of security by using encryption, secure connections, and SHA-256 hashing. In the future, I would use tools like dependency check and other vulnerability scanning tools to help identify potential problems. I would also research each vulnerability before deciding which solution would be the best way to fix it.
+
+To make sure the application was still working correctly, I tested it before and after making changes. I ran the application, checked that the features were working, and verified that the SHA-256 checksum produced the correct results. I also checked that the application still built and ran successfully after refactoring the code. This helped me make sure I didn't introduce new problems while improving security.
+
+Some of the tools and resources I used during this project were Java, Spring Boot, Eclipse, Maven, and the Java Keytool. I also learned more about encryption, hashing, certificates, and secure coding practices. These are tools and skills I can use in future programming assignments and possibly in a future software development job.
+
+For my portfolio, I would show employers the completed Artemis Financial report and the refactored Java project. These demonstrate that I can review existing code, identify security concerns, make improvements, and test an application to make sure it still works. I think this project is a good example of what I have learned in this course and the skills I can bring to a future job.
